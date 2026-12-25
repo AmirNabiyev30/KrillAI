@@ -1,0 +1,16 @@
+# Data and trained artifacts
+data/
+models/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Jupyter / editors
+.ipynb_checkpoints/
+.DS_Store

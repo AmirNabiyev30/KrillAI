@@ -1,0 +1,18 @@
+# Training and evaluation (GPU / CUDA)
+torch
+transformers
+accelerate
+datasets
+peft
+trl
+bitsandbytes
+vllm
+
+# Data handling and analysis
+scikit-learn
+pandas
+numpy
+matplotlib
+
+# Tests
+pytest
